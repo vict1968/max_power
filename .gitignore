@@ -1,1 +1,18 @@
-﻿venv/
+﻿# Виртуальные окружения Python
+.venv/
+venv/
+env/
+
+# Кэш и скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Настройки IDE и редакторов
+.vscode/
+.idea/
+
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+
